@@ -1,0 +1,1 @@
+Outline of a report for UNH Marine Docent program on North Atlantic Right Whales and attempts to avoid their impending extinction. Mostly links to internet resources and planned to be ported to MS Powerpoint for presentation.
